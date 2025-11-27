@@ -1,0 +1,29 @@
+.result{
+   border: 2px solid #b35400; 
+    border-top: 5px solid; /* سمك الحد العلوي أكبر */
+    border-image: linear-gradient(to right, #dabb8c, #3e4c62) 1;
+    width: 50%;
+    text-align: center;
+   margin-left: 25%;
+   margin-top: 20px;
+   border-radius: 10px;
+}
+
+
+h2 {
+        font-size: 38px;
+        margin-bottom: 20px;
+        color: rgb(75, 125, 125);
+        text-align: center;
+    }
+
+    p {
+        font-size: 22px;
+        font-weight: bold;
+        padding: 15px;
+        border-radius: 10px;
+        width: 60%;
+        text-align: center;
+        margin: 0 auto;
+        color: rgb(101, 174, 174);
+    }

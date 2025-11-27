@@ -1,0 +1,28 @@
+.results{
+    border: 5px solid rgb(31, 126, 123);
+    width: 50%;
+    text-align: center;
+   margin-left: 25%;
+   margin-top: 20px;
+   border-radius: 10px;
+   border-image: linear-gradient(45deg, #ff0000, #ff9900, #00cc00, #0066ff) 1;
+}
+
+
+h2 {
+        font-size: 38px;
+        margin-bottom: 20px;
+        color: rgb(75, 125, 125);
+        text-align: center;
+    }
+
+    p {
+        font-size: 22px;
+        font-weight: bold;
+        padding: 15px;
+        border-radius: 10px;
+        width: 60%;
+        text-align: center;
+        margin: 0 auto;
+        color: rgb(101, 174, 174);
+    }
